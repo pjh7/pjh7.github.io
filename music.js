@@ -138,7 +138,7 @@
 
   async function init() {
     try {
-      const res = await fetch('albums.csv?v=rym-20261208');
+      const res = await fetch('albums.csv?v=rym-20261208a');
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       albums = parseCSV(await res.text()).map(a => ({
         image: !a.image || a.image.startsWith('images/') ? a.image : `images/albums/${a.image}`,
