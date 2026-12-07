@@ -152,6 +152,15 @@
         <label for="gridSize">Grid <span id="gridSizeValue">5 × 5</span></label>
         <input type="range" id="gridSize" min="3" max="10" value="5">
       </div>
+      <div class="music-filters">
+        <label for="musicSource">Collection</label>
+        <select id="musicSource">
+          <option value="all">All recommendations</option>
+          <option value="rym">RYM · 4 stars and up</option>
+        </select>
+        <button id="musicShowAll" type="button" aria-pressed="false">Show all</button>
+        <span id="musicCount" role="status"></span>
+      </div>
       <div class="music-grid" id="musicGrid"></div>
     </section>
 

@@ -1,56 +1,103 @@
-image,title,artist,description
-Casiopea.jpg,Casiopea,Casiopea,Jazz fusion masterpiece with incredible technical skill
-hifianatomia.jpg,Hi-fi Anatomia,Soutaiseiriron,Experimental J-pop with unique arrangements — my personal favorite
-In_Colour.png,In Colour,Jamie xx,House music with emotional depth and perfect production
-Wavejobim.jpg,Wave,Antônio Carlos Jobim,Classic bossa nova album that defined a genre
-lucy_fanfare.jpg,Fanfare,Advantage Lucy,lovely j-indie album
-lampgensou.jpg,Lamp Phantasma,Lamp,
-ruinseverything.jpg,Ruins Everything,Snazzback,
-phosphene.jpg,Viewfinder Vol. 1: PHOSPHENE,Sam Gellaitry,
-kikuomiku7.jpg,Kikuo Miku 7,Kikuo,
-liwolalbum.jpg,Jade Moon Upon a Sea of Clouds,Yu-Peng Chen (Genshin Impact),
-cosmogramma.jpg,Cosmogramma,Flying Lotus,
-thenewsound.png,The New Sound,Geordie Greep,
-imagesandwords.jpg,Images and Words,Dream Theater,
-th06soundtrack.jpg,Touhou Koumakyo ~ the Embodiment of Scarlet Devil,ZUN,
-kapustinetudes.jpg,Kapustin - Eight Concert Etudes,Nikolai Kapustin,"My fav is sonata 1, by the way."
-foreverhowlong.jpg,Forever Howlong,"Black Country, New Road",
-eureka.jpg,Eureka,Kinoko Teikoku,
-becauseiloveyou.jpg,Because I love you,Yu Jae-Ha,
-madvillainy.png,Madvillainy,Madvillain,
-laurynhill.jpg,The Miseducation of Lauryn Hill,Lauryn Hill,
-lowendtheory.jpg,The Low End Theory,A Tribe Called Quest,
-graduation.jpg,Graduation,Kanye West,
-meltmyeyez.jpg,Melt My Eyez See Your Future,Denzel Curry,
-scaringthehoes.jpg,Scaring The Hoes,JPEGMAFIA,
-tpab.png,To Pimp A Butterfly,Kendrick Lamar,
-flowerboy.png,Flower Boy,"Tyler, The Creator",
-brat.png,BRAT,Charli xcx,
-tdstm.jpg,The Dark Side of The Moon,Pink Floyd,
-crumbling.png,Crumbling,Mid-Air Thief,
-workandnonwork.jpg,Work and Non Work,Broadcast,
-hades.jpg,Hades (The Nine Stages Of Change At The Deceased Remains),My Dead Girlfriend,
-soundsofsilence.jpg,Sounds of Silence,Simon & Garfunkel,
-qp.jpg,qp,Ichiko Aoba,
-reichvariations.jpg,"Reich: Variations for Winds, Strings and Keyboards","San Francisco Symphony, Edo de Waart",
-daphnisetchloe.jpg,Ravel: Daphnis et Chloé,"Berlin Philharmonic, Pierre Boulez",
-lust.jpg,[lust],Rei Harakami,
-revengeseekerz.jpg,Revengeseekerz,Jane Remover,
-sonasile.jpg,Sonasile,Shohei Amimori,
-yukaritelepath.jpg,Yukari Telepath,Coaltar of the Deepers,
-underscoresu.jpg,U,underscores,
-tricotthe.jpg,T H E,tricot,
-imaginaldisk.jpg,Imaginal Disk,Magdalena Bay,
-heiseifuuzoku.jpg,平成風俗,Sheena Ringo × Neko Saito,
-dupreekapustin.jpg,Kapustin: Piano Concertos Nos. 2 & 6 & Other Piano Works,"Frank Dupree, SWR Big Band, SWR Symphonieorchester, Dominik Beykirch",
-replica.jpg,Replica,Oneohtrix Point Never,
-mmfood.jpg,MM..FOOD,MF DOOM,
-funkystuff.jpg,Funky Stuff,Jiro Inagaki & Soul Media,
-cccq.jpg,"Communication, Cultural, Curiosity Quotient",CQ,
-argerichprokofiev.jpg,Prokofiev: Piano Concertos Nos. 1 & 3 - Bartók: Piano Concerto No. 3,"Martha Argerich, Orchestre Symphonique de Montréal, Charles Dutoit",
-sumojungle.jpg,Sumo Jungle Grandeur,Soichi Terada,
-mekakucity.jpg,Mekakucity Records,Jin,
-faurepelleas.jpg,"Fauré: Pelléas et Mélisande, Pavane, Fantaisie","Academy of St Martin in the Fields & Chorus, Neville Marriner",
-blackwoodpiano.jpg,Blackwood: Piano Music,Easley Blackwood,
-reporpoised.jpg,RePorpoised Phantasies,Machine Girl,
-saijiki.jpg,歳時記,3776,
+image,title,artist,description,rym_4_plus
+Casiopea.jpg,Casiopea,Casiopea,Jazz fusion masterpiece with incredible technical skill,1
+hifianatomia.jpg,Hi-fi Anatomia,Soutaiseiriron,Experimental J-pop with unique arrangements — my personal favorite,1
+In_Colour.png,In Colour,Jamie xx,House music with emotional depth and perfect production,
+Wavejobim.jpg,Wave,Antônio Carlos Jobim,Classic bossa nova album that defined a genre,1
+lucy_fanfare.jpg,Fanfare,Advantage Lucy,lovely j-indie album,1
+lampgensou.jpg,Lamp Phantasma,Lamp,,1
+ruinseverything.jpg,Ruins Everything,Snazzback,,
+phosphene.jpg,Viewfinder Vol. 1: PHOSPHENE,Sam Gellaitry,,1
+kikuomiku7.jpg,Kikuo Miku 7,Kikuo,,1
+liwolalbum.jpg,Jade Moon Upon a Sea of Clouds,Yu-Peng Chen (Genshin Impact),,1
+cosmogramma.jpg,Cosmogramma,Flying Lotus,,1
+thenewsound.png,The New Sound,Geordie Greep,,
+imagesandwords.jpg,Images and Words,Dream Theater,,1
+th06soundtrack.jpg,Touhou Koumakyo ~ the Embodiment of Scarlet Devil,ZUN,,1
+kapustinetudes.jpg,Kapustin - Eight Concert Etudes,Nikolai Kapustin,"My fav is sonata 1, by the way.",1
+foreverhowlong.jpg,Forever Howlong,"Black Country, New Road",,1
+eureka.jpg,Eureka,Kinoko Teikoku,,1
+becauseiloveyou.jpg,Because I love you,Yu Jae-Ha,,
+madvillainy.png,Madvillainy,Madvillain,,1
+laurynhill.jpg,The Miseducation of Lauryn Hill,Lauryn Hill,,1
+lowendtheory.jpg,The Low End Theory,A Tribe Called Quest,,1
+graduation.jpg,Graduation,Kanye West,,1
+meltmyeyez.jpg,Melt My Eyez See Your Future,Denzel Curry,,
+scaringthehoes.jpg,Scaring The Hoes,JPEGMAFIA,,1
+tpab.png,To Pimp A Butterfly,Kendrick Lamar,,1
+flowerboy.png,Flower Boy,"Tyler, The Creator",,1
+brat.png,BRAT,Charli xcx,,1
+tdstm.jpg,The Dark Side of The Moon,Pink Floyd,,1
+crumbling.png,Crumbling,Mid-Air Thief,,1
+workandnonwork.jpg,Work and Non Work,Broadcast,,
+hades.jpg,Hades (The Nine Stages Of Change At The Deceased Remains),My Dead Girlfriend,,
+soundsofsilence.jpg,Sounds of Silence,Simon & Garfunkel,,
+qp.jpg,qp,Ichiko Aoba,,
+reichvariations.jpg,"Reich: Variations for Winds, Strings and Keyboards","San Francisco Symphony, Edo de Waart",,1
+daphnisetchloe.jpg,Ravel: Daphnis et Chloé,"Berlin Philharmonic, Pierre Boulez",,1
+lust.jpg,[lust],Rei Harakami,,1
+revengeseekerz.jpg,Revengeseekerz,Jane Remover,,1
+sonasile.jpg,Sonasile,Shohei Amimori,,1
+yukaritelepath.jpg,Yukari Telepath,Coaltar of the Deepers,,1
+underscoresu.jpg,U,underscores,,1
+tricotthe.jpg,T H E,tricot,,1
+imaginaldisk.jpg,Imaginal Disk,Magdalena Bay,,1
+heiseifuuzoku.jpg,平成風俗,Sheena Ringo × Neko Saito,,1
+dupreekapustin.jpg,Kapustin: Piano Concertos Nos. 2 & 6 & Other Piano Works,"Frank Dupree, SWR Big Band, SWR Symphonieorchester, Dominik Beykirch",,1
+replica.jpg,Replica,Oneohtrix Point Never,,1
+mmfood.jpg,MM..FOOD,MF DOOM,,1
+funkystuff.jpg,Funky Stuff,Jiro Inagaki & Soul Media,,
+cccq.jpg,"Communication, Cultural, Curiosity Quotient",CQ,,1
+argerichprokofiev.jpg,Prokofiev: Piano Concertos Nos. 1 & 3 - Bartók: Piano Concerto No. 3,"Martha Argerich, Orchestre Symphonique de Montréal, Charles Dutoit",,
+sumojungle.jpg,Sumo Jungle Grandeur,Soichi Terada,,
+mekakucity.jpg,Mekakucity Records,Jin,,1
+faurepelleas.jpg,"Fauré: Pelléas et Mélisande, Pavane, Fantaisie","Academy of St Martin in the Fields & Chorus, Neville Marriner",,
+blackwoodpiano.jpg,Blackwood: Piano Music,Easley Blackwood,,
+reporpoised.jpg,RePorpoised Phantasies,Machine Girl,,1
+saijiki.jpg,歳時記,3776,,
+,歳時記 [Saijiki],3776,,1
+,The Birth and Death of the Universe Through Mount Fuji,3776,,1
+,Microtonal Compositions,Easley Blackwood,,1
+,Discovery,Daft Punk,,1
+,Thriller,Michael Jackson,,1
+,American Football (LP4),American Football,,1
+,Blackwood Plays Blackwood,Easley Blackwood,,1
+,Minecraft: Volume Alpha,C418,,1
+,Endtroducing.....,DJ Shadow,,1
+,No Pressure,Logic,,1
+,Memo Flora,Manchester Camerata / Sachio Fujioka / 田部京子 [Kyoko Tabe],,1
+,Illmatic,Nas,,1
+,Tranquilizer,Oneohtrix Point Never,,1
+,You Will Never Know Why,Sweet Trip,,1
+,꿈에서 걸려온 전화 [A Call From My Dream],김뜻돌 [Meaningful Stone],,1
+,Station,advantage Lucy,,1
+,Genshin Impact: Realm of Tranquil Eternity,Yu-Peng Chen,,1
+,What a Wonderful World's End,CQ,,1
+,Metropolis Pt. 2: Scenes From a Memory,Dream Theater,,1
+,Octavarium,Dream Theater,,1
+,You're Dead!,Flying Lotus,,1
+,공중도덕 [Gongjoong Doduk],공중도덕 [Gongjoong Doduk],,1
+,All My Heroes Are Cornballs,JPEGMAFIA,,1
+,LP!,JPEGMAFIA,,1
+,恋人へ [For Lovers],Lamp,,1
+,東京ユウトピア通信 [Tokyo Utopia Communications],Lamp,,1
+,Voyager,Moonchild,,1
+,Casa,Morelenbaum² / Sakamoto,,1
+,Frailty,Jane Remover,,1
+,Quest for Fire,Skrillex,,1
+,Velocity : Design : Comfort,Sweet Trip,,1
+,3,tricot,,1
+,My Beautiful Dark Twisted Fantasy,Kanye West,,1
+,うみねこのなく頃に Musicbox Red [Umineko no naku koro ni Musicbox Red],zts,,1
+,Kapustin Plays Kapustin: 24 Preludes,Николай Капустин [Nikolai Kapustin],,1
+,木洩陽通りにて [At Komorebi St.],ランプ,,1
+,スポーツ [Sports],東京事変 [Tokyo Incidents],,1
+,シンクロニシティーン [Synchroniciteen],相対性理論 [Soutaiseiriron],,1
+,Town Age,相対性理論 [Soutaiseiriron],,1
+,Super Mario 64,近藤浩治 [Koji Kondo],,1
+,Midnight Marauders,A Tribe Called Quest,,1
+,We Got It From Here… Thank You 4 Your Service,A Tribe Called Quest,,1
+,友達がいました [Tomodachi ga imashita],Trooper Salute,,1
+,해몽양 [Haemongyang],휴 [Hyoo],,1
+,杏の季節 [Apricot Season],advantage Lucy,,1
+,坂本（ギター） [Sakamoto on Guitar],Jonathan Bockelmann,,1
+,Philosophie du Soi,PAON,,1
